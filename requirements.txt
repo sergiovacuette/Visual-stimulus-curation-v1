@@ -1,0 +1,11 @@
+# Pinned to the versions used in the reported run.
+# Replace the pins if you reproduce on a different platform.
+torch>=2.0
+torchvision>=0.15
+transformers>=4.30
+pillow>=10.0
+pandas>=2.0
+openpyxl>=3.1
+# Screening Tool only:
+PyQt6>=6.5
+xlrd>=2.0.1        # .xls input; openpyxl covers .xlsx

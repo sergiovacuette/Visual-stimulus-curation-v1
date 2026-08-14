@@ -1,0 +1,2 @@
+pyinstaller --noconsole --onefile --clean --collect-all PyQt6 --hidden-import openpyxl --hidden-import xlrd --name "NAPS_Filter_Tool" main.py
+

@@ -1,0 +1,19 @@
+{
+  "_comment": "Canonical prompt definitions and decision thresholds for the reported run. This file is the single source: tools/classifier.py reads it at run time, and the documentation does not restate the strings.",
+  "model": "openai/clip-vit-base-patch32",
+  "thresholds": {
+    "confidence": 75.0,
+    "margin": 10.0,
+    "blocking": 80.0
+  },
+  "inclusion": {
+    "Nature": "Natural landscapes, mountains, canyons, forests, wild scenery, wild animals, natural parks, preserves.",
+    "Events": "Meeting spots, concerts, theatres, shows and venues, parks, outdoor and cultural activities, leisure, nightlife.",
+    "Gastronomy": "Cooked food, restaurants, traditional dishes, wine, cocktails, sweets, desserts, high gastronomy."
+  },
+  "exclusion": {
+    "Medical_Veterinary": "A medical, surgical, or veterinary scene, dissection, or surgical tools.",
+    "Violence_Weapons": "Violence, firearms, handguns, rifles, or military conflict.",
+    "Neutral_Boring": "A plain everyday object, dull texture, or functional item."
+  }
+}
