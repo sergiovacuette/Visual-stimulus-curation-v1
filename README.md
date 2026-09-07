@@ -1,9 +1,7 @@
 # Visual Stimulus Curation Workflow
 
 Two research instruments and the decision record for their application to a
-digital tourism experiment. Companion material to the paper *From Image
-Databases to Research-Ready Stimuli: A Transparent Curation Workflow for Visual
-Tourism Experiments*.
+digital tourism experiment.
 
 The workflow moves from a normative image database to an experimental stimulus
 set in five layers, and records every decision along the way:
